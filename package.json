@@ -1,6 +1,6 @@
 {
   "name": "@actsecurity/job",
-  "version": "0.1.84",
+  "version": "0.1.85",
   "description": "Async job runners with defined worker pools",
   "keywords": [
     "Typescript",

@@ -1,3 +1,5 @@
+## [0.1.85](https://github.com/act-security-labs/job/compare/v0.1.84...v0.1.85) (2026-12-26)
+
 ## [0.1.84](https://github.com/act-security-labs/job/compare/v0.1.83...v0.1.84) (2026-12-20)
 
 ## [0.1.83](https://github.com/act-security-labs/job/compare/v0.1.82...v0.1.83) (2026-12-19)
